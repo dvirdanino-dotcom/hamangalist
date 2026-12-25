@@ -1,0 +1,374 @@
+{
+ "atlas": {
+  "hi": {
+   "json": "atlas/hi/main.json",
+   "path": "atlas/hi/",
+   "scale": 1,
+   "pages": 2,
+   "bytes": 480262
+  },
+  "lo": {
+   "json": "atlas/lo/main.json",
+   "path": "atlas/lo/",
+   "scale": 0.5,
+   "pages": 2,
+   "bytes": 226722
+  }
+ },
+ "images": {
+  "hi": {
+   "bg1_far": {
+    "file": "images/hi/bg1_far.jpg",
+    "width": 1080,
+    "height": 720,
+    "bytes": 25021
+   },
+   "bg1_mid": {
+    "file": "images/hi/bg1_mid.webp",
+    "width": 1080,
+    "height": 460,
+    "bytes": 18908
+   },
+   "bg1_near": {
+    "file": "images/hi/bg1_near.jpg",
+    "width": 1080,
+    "height": 760,
+    "bytes": 15265
+   },
+   "bg2_far": {
+    "file": "images/hi/bg2_far.jpg",
+    "width": 1080,
+    "height": 720,
+    "bytes": 25707
+   },
+   "bg2_mid": {
+    "file": "images/hi/bg2_mid.webp",
+    "width": 1080,
+    "height": 460,
+    "bytes": 31102
+   },
+   "bg2_near": {
+    "file": "images/hi/bg2_near.jpg",
+    "width": 1080,
+    "height": 760,
+    "bytes": 32329
+   },
+   "bg3_far": {
+    "file": "images/hi/bg3_far.jpg",
+    "width": 1080,
+    "height": 720,
+    "bytes": 21648
+   },
+   "bg3_mid": {
+    "file": "images/hi/bg3_mid.webp",
+    "width": 1080,
+    "height": 460,
+    "bytes": 35996
+   },
+   "bg3_near": {
+    "file": "images/hi/bg3_near.jpg",
+    "width": 1080,
+    "height": 760,
+    "bytes": 23027
+   },
+   "bg4_far": {
+    "file": "images/hi/bg4_far.jpg",
+    "width": 1080,
+    "height": 720,
+    "bytes": 38456
+   },
+   "bg4_mid": {
+    "file": "images/hi/bg4_mid.webp",
+    "width": 1080,
+    "height": 460,
+    "bytes": 60992
+   },
+   "bg4_near": {
+    "file": "images/hi/bg4_near.jpg",
+    "width": 1080,
+    "height": 760,
+    "bytes": 14429
+   },
+   "bg5_far": {
+    "file": "images/hi/bg5_far.jpg",
+    "width": 1080,
+    "height": 720,
+    "bytes": 117704
+   },
+   "bg5_mid": {
+    "file": "images/hi/bg5_mid.webp",
+    "width": 1080,
+    "height": 460,
+    "bytes": 33254
+   },
+   "bg5_near": {
+    "file": "images/hi/bg5_near.jpg",
+    "width": 1080,
+    "height": 760,
+    "bytes": 34114
+   },
+   "table": {
+    "file": "images/hi/table.jpg",
+    "width": 1080,
+    "height": 560,
+    "bytes": 13573
+   }
+  },
+  "lo": {
+   "bg1_far": {
+    "file": "images/lo/bg1_far.jpg",
+    "width": 1080,
+    "height": 720,
+    "bytes": 10588
+   },
+   "bg1_mid": {
+    "file": "images/lo/bg1_mid.webp",
+    "width": 1080,
+    "height": 460,
+    "bytes": 11034
+   },
+   "bg1_near": {
+    "file": "images/lo/bg1_near.jpg",
+    "width": 1080,
+    "height": 760,
+    "bytes": 6513
+   },
+   "bg2_far": {
+    "file": "images/lo/bg2_far.jpg",
+    "width": 1080,
+    "height": 720,
+    "bytes": 10562
+   },
+   "bg2_mid": {
+    "file": "images/lo/bg2_mid.webp",
+    "width": 1080,
+    "height": 460,
+    "bytes": 15170
+   },
+   "bg2_near": {
+    "file": "images/lo/bg2_near.jpg",
+    "width": 1080,
+    "height": 760,
+    "bytes": 11478
+   },
+   "bg3_far": {
+    "file": "images/lo/bg3_far.jpg",
+    "width": 1080,
+    "height": 720,
+    "bytes": 9466
+   },
+   "bg3_mid": {
+    "file": "images/lo/bg3_mid.webp",
+    "width": 1080,
+    "height": 460,
+    "bytes": 17950
+   },
+   "bg3_near": {
+    "file": "images/lo/bg3_near.jpg",
+    "width": 1080,
+    "height": 760,
+    "bytes": 10083
+   },
+   "bg4_far": {
+    "file": "images/lo/bg4_far.jpg",
+    "width": 1080,
+    "height": 720,
+    "bytes": 15962
+   },
+   "bg4_mid": {
+    "file": "images/lo/bg4_mid.webp",
+    "width": 1080,
+    "height": 460,
+    "bytes": 31678
+   },
+   "bg4_near": {
+    "file": "images/lo/bg4_near.jpg",
+    "width": 1080,
+    "height": 760,
+    "bytes": 6025
+   },
+   "bg5_far": {
+    "file": "images/lo/bg5_far.jpg",
+    "width": 1080,
+    "height": 720,
+    "bytes": 44469
+   },
+   "bg5_mid": {
+    "file": "images/lo/bg5_mid.webp",
+    "width": 1080,
+    "height": 460,
+    "bytes": 16254
+   },
+   "bg5_near": {
+    "file": "images/lo/bg5_near.jpg",
+    "width": 1080,
+    "height": 760,
+    "bytes": 13880
+   },
+   "table": {
+    "file": "images/lo/table.jpg",
+    "width": 1080,
+    "height": 560,
+    "bytes": 4831
+   }
+  }
+ },
+ "layout": {
+  "amit": {
+   "canvas": {
+    "width": 450,
+    "height": 524,
+    "originX": 205,
+    "originY": 256
+   },
+   "shoulder": {
+    "x": 78,
+    "y": 72
+   },
+   "hand": {
+    "x": 0,
+    "y": 96
+   },
+   "browLeft": {
+    "x": -42,
+    "y": -84
+   },
+   "browRight": {
+    "x": 42,
+    "y": -84
+   },
+   "apronText": {
+    "x": 0,
+    "y": 136
+   }
+  },
+  "guest": {
+   "width": 260,
+   "height": 350,
+   "originX": 130,
+   "originY": 190
+  },
+  "grill": {
+   "width": 880,
+   "height": 300,
+   "marginX": 60,
+   "marginTop": 40,
+   "bodyWidth": 1000,
+   "bodyHeight": 520
+  },
+  "slice": {
+   "button": 56,
+   "panel": 60,
+   "bubble": 36
+  },
+  "background": {
+   "far": {
+    "width": 1080,
+    "height": 720
+   },
+   "mid": {
+    "width": 1080,
+    "height": 460
+   },
+   "near": {
+    "width": 1080,
+    "height": 760
+   }
+  }
+ },
+ "audio": {
+  "music": {
+   "menu": {
+    "bpm": 96,
+    "bars": 32,
+    "loopStart": 0.25,
+    "loopDuration": 80,
+    "layers": {
+     "base": "audio/menu_base.mp3",
+     "drums": "audio/menu_drums.mp3",
+     "melody": "audio/menu_melody.mp3"
+    }
+   },
+   "arena12": {
+    "bpm": 108,
+    "bars": 32,
+    "loopStart": 0.25,
+    "loopDuration": 71.11111111111111,
+    "layers": {
+     "base": "audio/arena12_base.mp3",
+     "drums": "audio/arena12_drums.mp3",
+     "melody": "audio/arena12_melody.mp3",
+     "extra": "audio/arena12_extra.mp3"
+    }
+   },
+   "arena3": {
+    "bpm": 118,
+    "bars": 32,
+    "loopStart": 0.25,
+    "loopDuration": 65.08474576271186,
+    "layers": {
+     "base": "audio/arena3_base.mp3",
+     "drums": "audio/arena3_drums.mp3",
+     "melody": "audio/arena3_melody.mp3",
+     "extra": "audio/arena3_extra.mp3"
+    }
+   },
+   "arena4": {
+    "bpm": 126,
+    "bars": 32,
+    "loopStart": 0.25,
+    "loopDuration": 60.95238095238095,
+    "layers": {
+     "base": "audio/arena4_base.mp3",
+     "drums": "audio/arena4_drums.mp3",
+     "melody": "audio/arena4_melody.mp3",
+     "extra": "audio/arena4_extra.mp3"
+    }
+   },
+   "arena5": {
+    "bpm": 134,
+    "bars": 32,
+    "loopStart": 0.25,
+    "loopDuration": 57.3134328358209,
+    "layers": {
+     "base": "audio/arena5_base.mp3",
+     "drums": "audio/arena5_drums.mp3",
+     "melody": "audio/arena5_melody.mp3",
+     "extra": "audio/arena5_extra.mp3"
+    }
+   }
+  },
+  "stingers": {
+   "win": "audio/win.wav",
+   "lose": "audio/lose.wav"
+  },
+  "sfx": {
+   "sizzle": "audio/sfx_sizzle.wav",
+   "place": "audio/sfx_place.wav",
+   "flip": "audio/sfx_flip.wav",
+   "bell": "audio/sfx_bell.wav",
+   "serve": "audio/sfx_serve.wav",
+   "coin": "audio/sfx_coin.wav",
+   "fan": "audio/sfx_fan.wav",
+   "flame": "audio/sfx_flame.wav",
+   "burn": "audio/sfx_burn.wav",
+   "wind": "audio/sfx_wind.wav",
+   "reject": "audio/sfx_reject.wav",
+   "trash": "audio/sfx_trash.wav",
+   "angry": "audio/sfx_angry.wav",
+   "warn": "audio/sfx_warn.wav",
+   "click": "audio/sfx_click.wav",
+   "star": "audio/sfx_star.wav",
+   "topping": "audio/sfx_topping.wav",
+   "murmur_neighbor": "audio/sfx_murmur_neighbor.wav",
+   "murmur_aunt": "audio/sfx_murmur_aunt.wav",
+   "murmur_uncle": "audio/sfx_murmur_uncle.wav",
+   "murmur_kid": "audio/sfx_murmur_kid.wav",
+   "amit_cheer": "audio/sfx_amit_cheer.wav",
+   "murmur_friend": "audio/sfx_murmur_friend.wav",
+   "murmur_judge": "audio/sfx_murmur_judge.wav",
+   "thermo": "audio/sfx_thermo.wav",
+   "gavel": "audio/sfx_gavel.wav"
+  }
+ }
+}
